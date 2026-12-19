@@ -20,7 +20,7 @@ exports.config = {
 ],
     logLevel: 'error',
     bail: 0,
-    baseUrl: 'https://e3dda7d0-2d4c-4005-bea4-21258d7308b3.serverhub.practicum-services.com',
+    baseUrl: 'https://cnt-db322a0f-99b9-4d86-8331-cffd23c839ba.containerhub.tripleten-services.com',
     waitforTimeout: 10000,
     connectionRetryTimeout: 120000,
     connectionRetryCount: 3,

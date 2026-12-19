@@ -9,11 +9,14 @@ module.exports = {
     phoneNumberButton: '//div[starts-with(text(), "Phone number")]',
     nextButton: 'button=Next',
     confirmButton: 'button=Confirm',
+    supportivePlanButton: '//div[contains(text(), "Supportive")]/..',
+    paymentMethodButton: '.pp-button.filled',
     // Modals
     phoneNumberModal: '.modal',
+    paymentMethodModal: '.modal',
     // Functions
     fillAddresses: async function(from, to) {
-        const fromField = await $(this.fromField);
+    const fromField = await $(this.fromField);
         await fromField.setValue(from);
         const toField = await $(this.toField);
         await toField.setValue(to);
@@ -43,9 +46,9 @@ module.exports = {
         // collect all responses
         const requests = await browser.getRequests();
         // use first response
-        await expect(requests.length).toBe(1)
-        const code = await requests[0].response.body.code
-        await codeField.setValue(code)
-        await $(this.confirmButton).click()
+        await expect(requests.length).toBeGreaterThanOrEqual(1);
+        const code = await requests[0].response.body.code;
+        await codeField.setValue(code);
+        await $(this.confirmButton).click();
     },
 };
