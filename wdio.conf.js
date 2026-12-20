@@ -14,13 +14,13 @@ exports.config = {
         browserName: 'firefox',
         acceptInsecureCerts: true,
         'moz:firefoxOptions': {
-            //args: ['-headless']
+            args: ['-headless']
         }
     }
 ],
     logLevel: 'error',
     bail: 0,
-    baseUrl: 'https://cnt-db0ac5e0-e1f7-4536-80b3-62a8d1e4f286.containerhub.tripleten-services.com',
+    baseUrl: 'https://cnt-57c3fd0f-987d-4439-8225-35c3f82551fd.containerhub.tripleten-services.com',
     waitforTimeout: 10000,
     connectionRetryTimeout: 120000,
     connectionRetryCount: 3,
