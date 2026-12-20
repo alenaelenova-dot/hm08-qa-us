@@ -77,7 +77,7 @@ module.exports = {
     },
     submitCard: async function(cardNumber, cardCode) {     
         await this.fillCardNumber(cardNumber);
-        cardCodeField = await $(this.cardCodeField);
+        const cardCodeField = await $(this.cardCodeField);
         await cardCodeField.waitForDisplayed();
         await cardCodeField.click();
         await this.fillCardCode(cardCode);
