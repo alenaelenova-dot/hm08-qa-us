@@ -49,6 +49,7 @@ describe('Create a taxi order', () => {
         const messageField = await $(page.messageField);
         await messageField.waitForDisplayed();
         await messageField.setValue('Happy to see you soon!');
+        await expect(messageField).toHaveValue('Happy to see you soon!');
     }) 
     it('should order a Blanket and handkerchiefs', async () => {
         const supportivePlanButton = await $(page.supportivePlanButton);

@@ -20,7 +20,7 @@ exports.config = {
 ],
     logLevel: 'error',
     bail: 0,
-    baseUrl: 'https://cnt-57c3fd0f-987d-4439-8225-35c3f82551fd.containerhub.tripleten-services.com',
+    baseUrl: 'https://cnt-aeed65b5-385a-4d6f-845f-1c2b23e428d4.containerhub.tripleten-services.com',
     waitforTimeout: 10000,
     connectionRetryTimeout: 120000,
     connectionRetryCount: 3,
